@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="1C v8std standards">
+  <defs>
+    <mask id="v8std-page-cut">
+      <rect x="0" y="0" width="36" height="36" fill="#fff"/>
+      <rect x="21.4" y="8.6" width="9.2" height="9.2" rx="1.6" fill="#000"/>
+    </mask>
+  </defs>
+  <!-- Подложка-скругление: Plugin Manager рисует тайл без заливки, поэтому
+       иконка несёт собственный фон. Он даёт одинаковый контраст в светлой и
+       тёмной теме и не зависит от цвета тайла. Плитку целиком не заливаем:
+       поля по 1.6 юнита оставляют силуэт, а не квадрат. -->
+  <rect x="1.6" y="1.6" width="32.8" height="32.8" rx="8" fill="#fdf3dd" stroke="#c98a12" stroke-width="1.4"/>
+  <g mask="url(#v8std-page-cut)">
+    <path d="M10.4 7.6h11.8a2.4 2.4 0 0 1 2.4 2.4v16.4a2.4 2.4 0 0 1-2.4 2.4H10.4A2.4 2.4 0 0 1 8 26.4V10a2.4 2.4 0 0 1 2.4-2.4Z" fill="#e8a72c"/>
+    <path d="M10.4 7.6h11.8a2.4 2.4 0 0 1 2.4 2.4v16.4a2.4 2.4 0 0 1-2.4 2.4H10.4A2.4 2.4 0 0 1 8 26.4V10a2.4 2.4 0 0 1 2.4-2.4Z" fill="none" stroke="#7a5506" stroke-width="1.4"/>
+  </g>
+  <path d="M12.6 14.2h7.4M12.6 17.6h7.4M12.6 21h5" stroke="#5c4005" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="24.8" cy="13.2" r="5.6" fill="#2f7d4f"/>
+  <circle cx="24.8" cy="13.2" r="5.6" fill="none" stroke="#fdf3dd" stroke-width="1.1"/>
+  <path d="M22.2 13.3l1.8 1.8 3-3.1" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

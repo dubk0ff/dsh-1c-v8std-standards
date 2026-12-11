@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="A 1C code module beside the v8std reference digests it is checked against">
+  <defs>
+    <linearGradient id="v8std-preview-page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbfbfd"/>
+      <stop offset="1" stop-color="#f0f1f5"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="300" fill="url(#v8std-preview-page)"/>
+
+  <!-- Left: a 1C code module -->
+  <g>
+    <rect x="40" y="44" width="268" height="212" rx="12" fill="#ffffff" stroke="#d7dae1" stroke-width="2"/>
+    <rect x="40" y="44" width="268" height="34" rx="12" fill="#eef0f4"/>
+    <rect x="40" y="66" width="268" height="12" fill="#eef0f4"/>
+    <circle cx="60" cy="61" r="4" fill="#c6cad3"/>
+    <circle cx="74" cy="61" r="4" fill="#c6cad3"/>
+    <circle cx="88" cy="61" r="4" fill="#c6cad3"/>
+
+    <!-- procedure header -->
+    <path d="M60 100h84" stroke="#3f6fb5" stroke-width="7" stroke-linecap="round"/>
+    <path d="M150 100h56" stroke="#8b93a3" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- body lines, indented -->
+    <path d="M74 122h96" stroke="#b9bfca" stroke-width="6" stroke-linecap="round"/>
+    <path d="M74 142h150" stroke="#b9bfca" stroke-width="6" stroke-linecap="round"/>
+    <path d="M74 162h118" stroke="#b9bfca" stroke-width="6" stroke-linecap="round"/>
+    <path d="M74 182h134" stroke="#b9bfca" stroke-width="6" stroke-linecap="round"/>
+    <path d="M60 202h72" stroke="#b9bfca" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- a highlighted rule tag -->
+    <rect x="74" y="216" width="66" height="20" rx="6" fill="#fdf0d0" stroke="#e0b64a" stroke-width="1.5"/>
+    <path d="M86 226h42" stroke="#b8860b" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- connector -->
+  <path d="M316 150h44" stroke="#c6cad3" stroke-width="2.5" stroke-dasharray="7 6" stroke-linecap="round"/>
+  <path d="M354 143l10 7-10 7z" fill="#c6cad3"/>
+
+  <!-- Right: stacked reference digests -->
+  <g>
+    <rect x="372" y="52" width="228" height="46" rx="10" fill="#ffffff" stroke="#d7dae1" stroke-width="2"/>
+    <rect x="388" y="68" width="14" height="14" rx="4" fill="#2f7d4f"/>
+    <path d="M394 71.5l3 3 5-5" fill="none" stroke="#eaf7ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M414 68h120" stroke="#8b93a3" stroke-width="6" stroke-linecap="round"/>
+    <path d="M414 80h74" stroke="#c6cad3" stroke-width="5" stroke-linecap="round"/>
+
+    <rect x="372" y="108" width="228" height="46" rx="10" fill="#ffffff" stroke="#d7dae1" stroke-width="2"/>
+    <rect x="388" y="124" width="14" height="14" rx="4" fill="#2f7d4f"/>
+    <path d="M394 127.5l3 3 5-5" fill="none" stroke="#eaf7ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M414 124h138" stroke="#8b93a3" stroke-width="6" stroke-linecap="round"/>
+    <path d="M414 136h58" stroke="#c6cad3" stroke-width="5" stroke-linecap="round"/>
+
+    <rect x="372" y="164" width="228" height="46" rx="10" fill="#ffffff" stroke="#d7dae1" stroke-width="2"/>
+    <rect x="388" y="180" width="14" height="14" rx="4" fill="#2f7d4f"/>
+    <path d="M394 183.5l3 3 5-5" fill="none" stroke="#eaf7ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M414 180h102" stroke="#8b93a3" stroke-width="6" stroke-linecap="round"/>
+    <path d="M414 192h88" stroke="#c6cad3" stroke-width="5" stroke-linecap="round"/>
+
+    <rect x="372" y="220" width="228" height="36" rx="10" fill="#ffffff" stroke="#d7dae1" stroke-width="2"/>
+    <rect x="388" y="231" width="14" height="14" rx="4" fill="#f4c95d" stroke="#b8860b" stroke-width="1.4"/>
+    <path d="M414 231h96" stroke="#8b93a3" stroke-width="6" stroke-linecap="round"/>
+    <path d="M414 242h62" stroke="#c6cad3" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

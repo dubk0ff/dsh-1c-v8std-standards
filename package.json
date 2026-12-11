@@ -1,0 +1,61 @@
+{
+  "name": "dsh-1c-v8std-standards",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Стандарты разработки 1С (v8std) как встроенный навык DSH: 8 справочников, 68 стандартов, карта диагностик АПК / BSL LS / v8-code-style",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "check:svg": "node scripts/check-svg.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "check:links:offline": "node scripts/check-links.mjs --offline",
+    "test": "node scripts/test.mjs",
+    "test:registry": "node scripts/test-registry.mjs",
+    "release": "npm run check && npm run check:svg && npm run test && npm run test:registry && npm run check:links"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.1.0"
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "skill",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    ".gitattributes",
+    "scripts/check-links.mjs",
+    "scripts/check-svg.mjs",
+    "scripts/test-registry.mjs"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "skill",
+    "1c",
+    "bsl",
+    "v8std",
+    "standards",
+    "линтер"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

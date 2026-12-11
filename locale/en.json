@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "1C v8std standards",
+    "description": "Adds the v8std skill for 1C:Enterprise development standards to every session in this profile: naming, module structure, exceptions, transactions, queries, client-server, form handlers, and access checks. The skill carries eight condensed reference digests covering 68 standards, each rule tagged with its stdN number, plus a symptom-to-diagnostic map for the 1C code analyzer (APK), BSL Language Server, and v8-code-style. Load it by asking about 1C code, a v8std standard number, or a linter finding; the model then reads the digest for the topic and cites the standard number, linking to the full text. The full wording of a standard always lives upstream, so the skill points at the v8std repository rather than replacing it. The reference digests are read from the plugin's own package files, so editing them needs no reinstall; turning the plugin off in Plugins removes the skill from the session catalog.",
+    "detail": "docs/DETAIL.md"
+  }
+}

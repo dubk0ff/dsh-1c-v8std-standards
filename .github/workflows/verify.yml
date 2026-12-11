@@ -1,0 +1,27 @@
+name: verify
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      # Статические проверки пакета и поведение плагина на фейковом контексте.
+      - name: Check package
+        run: node scripts/check.mjs
+
+      - name: Test plugin
+        run: node scripts/test.mjs
+
+      # Адреса в навыке: ловит незаменённые плейсхолдеры и мёртвые ссылки.
+      - name: Check skill links
+        run: node scripts/check-links.mjs
