@@ -1,6 +1,6 @@
 {
   "name": "dsh-1c-v8std-standards",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "description": "Стандарты разработки 1С (v8std) как встроенный навык DSH: 8 справочников, 68 стандартов, карта диагностик АПК / BSL LS / v8-code-style",
   "type": "module",
